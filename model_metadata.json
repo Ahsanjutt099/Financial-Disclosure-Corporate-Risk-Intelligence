@@ -1,0 +1,25 @@
+{
+    "project_name": "Financial Disclosure & Corporate Risk Intelligence",
+    "dataset": "PenumbraAI/sec-edgar-filing-risks",
+    "input_column": "risk_text",
+    "target_column": "risk_category",
+    "selected_model": "Logistic Regression",
+    "classes": [
+        "competition",
+        "customer",
+        "cybersecurity",
+        "economic",
+        "financial",
+        "intellectual_property",
+        "legal",
+        "market",
+        "operational",
+        "product",
+        "regulatory",
+        "staff",
+        "supply_chain",
+        "technology"
+    ],
+    "sample_count_after_cleaning": 2683,
+    "class_count": 14
+}
